@@ -24,4 +24,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
+# Nested GitHub repository
 AI-Business-Analytics-Decision-Support-Agent-/
+
+# Application backup
+app_backup.py
